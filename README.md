@@ -25,9 +25,9 @@ Get the current build from the **[latest GitHub release](https://github.com/side
 
 ## Quick start
 
-1. Download \`Hacking.multi.tool.exe\` from the release page.
+1. Download `Hacking.multi.tool.exe` from the release page.
 2. Check the SHA-256 digest if you want to verify the download.
-3. Open the \`.exe\` file to run the tool.
+3. Open the `.exe` file to run the tool.
 
 ### Verify the download
 
