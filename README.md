@@ -12,6 +12,10 @@
 
 > A compact, single-file Windows utility release with more modules planned for future builds.
 
+> Built in about **2 hours** as a fast experimental project.
+
+If you find the project interesting, please consider giving the repository a ⭐ **star** — it helps others discover it and supports future updates.
+
 
 > [!CAUTION]
 > ## READ THIS BEFORE DOWNLOADING OR RUNNING
