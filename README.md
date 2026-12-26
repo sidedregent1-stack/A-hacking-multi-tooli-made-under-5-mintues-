@@ -12,6 +12,18 @@
 
 > A compact, single-file Windows utility release with more modules planned for future builds.
 
+
+> [!CAUTION]
+> ## READ THIS BEFORE DOWNLOADING OR RUNNING
+>
+> This project may include high-risk functionality such as web scraping, port scanning, denial-of-service (DDoS) features, and cryptocurrency-mining components. These capabilities can cause service disruption, unauthorized access attempts, resource theft, privacy violations, or damage to systems and networks.
+>
+> **Do not run this software on any system, account, network, or service unless you own it or have explicit written authorization to test it.** Never use it to launch denial-of-service attacks, scan targets without permission, evade security controls, mine cryptocurrency on someone else’s hardware, collect data unlawfully, or interfere with services.
+>
+> Use only isolated lab environments and test targets that you control. Review the executable before running it, understand what it does, and comply with applicable laws, contracts, platform rules, and organizational policies. A disclaimer does not make unauthorized activity legal or safe.
+>
+> The maintainers provide no guarantee that the software is safe, harmless, or suitable for production use. You accept responsibility for any consequences, including service outages, data loss, device damage, privacy issues, legal claims, or other harm.
+
 > [!IMPORTANT]
 > Use this software only on systems you own or have explicit permission to test. You are responsible for complying with all applicable laws, contracts, and policies.
 
